@@ -3,6 +3,7 @@ mod automation;
 mod commands;
 mod config;
 mod hotkeys;
+mod msvc_shim;
 mod paths;
 mod renderer;
 mod samples;

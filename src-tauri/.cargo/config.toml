@@ -1,0 +1,4 @@
+[target.x86_64-pc-windows-gnu]
+# GNU ld crashes on the MSVC-mangled (??) symbols in WebView2LoaderStatic.lib;
+# LLD (bundled with rustup) handles them, so link with rust-lld.
+linker = "rust-lld"
