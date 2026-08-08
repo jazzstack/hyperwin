@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- Gruvbox neutrals, remapped over the default `zinc` scale --- */
+  --color-zinc-50: #fbf1c7;
+  --color-zinc-100: #fbf1c7;
+  --color-zinc-200: #ebdbb2;
+  --color-zinc-300: #d5c4a1;
+  --color-zinc-400: #bdae93;
+  --color-zinc-500: #a89984;
+  --color-zinc-600: #928374;
+  --color-zinc-700: #665c54;
+  --color-zinc-800: #504945;
+  --color-zinc-900: #3c3836;
+  --color-zinc-950: #282828;
+
+  /* --- indigo → Gruvbox blue (active states, focus, decorative accents) --- */
+  --color-indigo-50: #f0f3f4;
+  --color-indigo-100: #dce5e9;
+  --color-indigo-200: #c3d3db;
+  --color-indigo-300: #a7c0cc;
+  --color-indigo-400: #83a598;
+  --color-indigo-500: #6f9aab;
+  --color-indigo-600: #5d8a9c;
+  --color-indigo-700: #4d7788;
+  --color-indigo-800: #3e616f;
+  --color-indigo-900: #2f4b57;
+  --color-indigo-950: #1d2f38;
+
+  /* --- emerald → Gruvbox green (primary actions / success) --- */
+  --color-emerald-50: #f1f2de;
+  --color-emerald-100: #e3e6bd;
+  --color-emerald-200: #d3d89a;
+  --color-emerald-300: #c3c87a;
+  --color-emerald-400: #b8bb26;
+  --color-emerald-500: #b8bb26;
+  --color-emerald-600: #a3a622;
+  --color-emerald-700: #8a8d1d;
+  --color-emerald-800: #6f7218;
+  --color-emerald-900: #545612;
+  --color-emerald-950: #2d2e0c;
+
+  /* --- rose → Gruvbox red (destructive / errors) --- */
+  --color-rose-50: #f7e6e3;
+  --color-rose-100: #f2d8d4;
+  --color-rose-200: #e8b7b0;
+  --color-rose-300: #de928a;
+  --color-rose-400: #fb4934;
+  --color-rose-500: #fb4934;
+  --color-rose-600: #e33d2a;
+  --color-rose-700: #c03322;
+  --color-rose-800: #9b2a1c;
+  --color-rose-900: #772015;
+  --color-rose-950: #3a110b;
+
+  /* --- amber → Gruvbox yellow (warnings / favorites) --- */
+  --color-amber-50: #fbf0d0;
+  --color-amber-100: #f8e3a4;
+  --color-amber-200: #f5d878;
+  --color-amber-300: #fabd2f;
+  --color-amber-400: #fabd2f;
+  --color-amber-500: #e3a82a;
+  --color-amber-600: #c98f23;
+  --color-amber-700: #a6751c;
+  --color-amber-800: #7f5a15;
+  --color-amber-900: #5c4210;
+  --color-amber-950: #2e2108;
+
+  /* --- keep white / black warm so text and overlays stay Gruvbox --- */
+  --color-white: #fbf1c7;
+  --color-black: #1d2021;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #282828; /* bg0 */
+  color: #fbf1c7; /* fg0 */
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #504945; /* bg2 */
+  border-radius: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
