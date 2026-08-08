@@ -4,6 +4,9 @@ node_modules/
 # Frontend build output
 dist/
 
+# Portable build staging output
+portable/
+
 # Rust build output
 src-tauri/target/
 
